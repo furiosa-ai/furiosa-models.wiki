@@ -7,5 +7,5 @@ Welcome to the furiosa-models-experimental wiki!
 | ----------- | ----------- |
 | YOLOv5   | https://github.com/furiosa-ai/yolov5-demo |
 
-## References
+## See Also
 * [Warboy Target Models](https://www.notion.so/furiosa/Warboy-Target-Models-548fc60cb85d49be8c6f384acbc99815)
