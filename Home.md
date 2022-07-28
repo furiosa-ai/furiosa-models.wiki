@@ -6,6 +6,14 @@ git clone https://github.com/furiosa-ai/furiosa-models-experimental
 pip install .
 ```
 
+### Building Documents
+```
+pip install mkdocs-material
+mkdocs build
+```
+
+Then, open `site/index.html` under the source root in your web browser.
+
 ## Testing
 ```
 git clone https://github.com/furiosa-ai/furiosa-models-experimental
