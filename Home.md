@@ -1,6 +1,22 @@
 Welcome to the furiosa-models-experimental wiki!
 
----
+## Building
+```
+git clone https://github.com/furiosa-ai/furiosa-models-experimental
+pip install .
+```
+
+## Testing
+```
+git clone https://github.com/furiosa-ai/furiosa-models-experimental
+
+pip install .[test]
+pytest ./scripts
+# or
+pytest ./tests
+# for all tests
+pytest .
+```
 
 ## Model References
 | Model       | Link |
