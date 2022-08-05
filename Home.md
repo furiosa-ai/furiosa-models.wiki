@@ -26,10 +26,10 @@ pytest ./tests
 pytest .
 ```
 
-## Model References
-| Model       | Link |
-| ----------- | ----------- |
-| YOLOv5   | https://github.com/furiosa-ai/yolov5-demo |
+## Model Sources
+| Model       | MD5 Hash | Description | Link |
+| ----------- | -------- |------------ | ---- |
+
 
 ## See Also
 * [Warboy Target Models](https://www.notion.so/furiosa/Warboy-Target-Models-548fc60cb85d49be8c6f384acbc99815)
