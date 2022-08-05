@@ -1,6 +1,6 @@
 Welcome to the furiosa-models-experimental wiki!
 
-## Building
+## Building (for Developer)
 ```
 git clone https://github.com/furiosa-ai/furiosa-models-experimental
 git submodules update --init --recursive
