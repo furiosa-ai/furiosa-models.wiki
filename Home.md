@@ -4,7 +4,7 @@ Welcome to the furiosa-models-experimental wiki!
 ### Building for Development
 ```
 git clone https://github.com/furiosa-ai/furiosa-models-experimental
-git submodules update --init --recursive
+git submodule update --init --recursive
 maturine develop
 ```
 
