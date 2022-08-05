@@ -3,7 +3,8 @@ Welcome to the furiosa-models-experimental wiki!
 ## Building
 ```
 git clone https://github.com/furiosa-ai/furiosa-models-experimental
-pip install .
+git submodules update --init --recursive
+maturine develop
 ```
 
 ### Building Documents
