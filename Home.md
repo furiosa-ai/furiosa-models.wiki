@@ -29,9 +29,9 @@ pytest .
 ```
 
 ## Model Sources
-| Model       | Contact | File name                                   | Date     | MD5 Hash                         | Description                    | Link      |
-| ----------- | ----------| ------------------------------------------- |----------| -------------------------------- | ------------------------------ |-----------|
-| ResNet50    | JeongLae Cho | mlcommons_resnet50_v1.5_int8_truncated.onnx | 22-07-20 | 68759383c432c580fbfdf0bafe310611 | Truncated like mlcommons models| [Slack](https://furiosa-ai.slack.com/archives/C03M6M0DT4Z/p1658374521205629) |
+| Model       | Contact | Current File | Original Filename | Date     | MD5 Hash (8 chars) | Description                    | Link      |
+| ----------- | --------| ------------ | ----------------- |----------| ------------------ | ------------------------------ |-----------|
+| ResNet50    | JeongLae Cho | mlcommons_resnet50_v1.5_int8_truncated.onnx | mlcommons_resnet50_v1.5_int8_truncated.onnx | 22-07-20 | 68759383 | Truncated like mlcommons models| [Slack](https://furiosa-ai.slack.com/archives/C03M6M0DT4Z/p1658374521205629) |
 
 ### How to get md5 hash
 ```
