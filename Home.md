@@ -29,9 +29,15 @@ pytest .
 ```
 
 ## Model Sources
-| Model       | MD5 Hash | Description | Link |
-| ----------- | -------- |------------ | ---- |
+| Model       | File name                                   | Date     | MD5 Hash                         | Description                    | Link      |
+| ----------- | ------------------------------------------- |----------| -------------------------------- | ------------------------------ |-----------|
+| ResNet50    | mlcommons_resnet50_v1.5_int8_truncated.onnx | 22-07-20 | 68759383c432c580fbfdf0bafe310611 | Truncated like mlcommons models| [Slack](https://furiosa-ai.slack.com/archives/C03M6M0DT4Z/p1658374521205629) |
 
+### How to get md5 hash
+```
+$ md5sum <file>.onnx
+68759383c432c580fbfdf0bafe310611
+```
 
 ## See Also
 * [Warboy Target Models](https://www.notion.so/furiosa/Warboy-Target-Models-548fc60cb85d49be8c6f384acbc99815)
