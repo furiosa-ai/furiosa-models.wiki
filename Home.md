@@ -5,25 +5,37 @@ Welcome to the furiosa-models-experimental wiki!
 ```
 git clone https://github.com/furiosa-ai/furiosa-models-experimental
 git submodule update --init --recursive
-maturine develop
+# python setup.py develop
+pip install --editable .
 ```
 
 ### Building Documents
+
+#### Build documents directly
+
 ```
-pip install mkdocs-material
+pip install -r ./docs/requirements.txt
 mkdocs build
 ```
 
 Then, open `site/index.html` under the source root in your web browser.
 
+#### Build and serve using `mkdocs`
+
+```
+pip install -r ./docs/requirements.txt
+mkdocs serve
+# Open 0.0.0.0:8000 in web browser
+```
+
 ## Testing
 ```
 git clone https://github.com/furiosa-ai/furiosa-models-experimental
-
-pip install .[test]
-pytest ./scripts
-# or
+cd furiosa-models-experimental
+pip install .[test]  # pip install --editable .[test]
 pytest ./tests
+# or if you have FuriosaAI hardware
+pytest ./scripts
 # for all tests
 pytest .
 ```
