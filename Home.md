@@ -4,7 +4,7 @@ Welcome to the furiosa-models wiki!
 ### Prerequisites
 ```
 git clone https://github.com/furiosa-ai/furiosa-models
-dvc pull -r origin # Set up AWS S3 credential before running it
+dvc pull -r s3origin # Set up AWS S3 credential before running it
 
 export DPKG_VERSION=0.8.0-2+nightly-220827
 sudo apt-get install furiosa-libcompiler=${DPKG_VERSION} \
