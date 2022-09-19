@@ -1,4 +1,4 @@
-Welcome to the furiosa-models-experimental wiki!
+Welcome to the furiosa-models wiki!
 
 ## Building
 ### Prerequisites
