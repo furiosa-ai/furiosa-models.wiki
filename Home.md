@@ -52,8 +52,8 @@ pytest .
 | Model       | Contact | Current File | Original Filename | Date     | MD5 Hash (8 chars) | Description                    | Link      |
 | ----------- | --------| ------------ | ----------------- |----------| ------------------ | ------------------------------ |-----------|
 | ResNet50    | JeongLae Cho | mlcommons_resnet50_v1.5_int8_truncated.onnx | mlcommons_resnet50_v1.5_int8_truncated.onnx | 22-07-20 | 68759383 | Truncated like mlcommons models| [Slack](https://furiosa-ai.slack.com/archives/C03M6M0DT4Z/p1658374521205629) |
-| YOLOv5l | Kevin   | yolov5l_int8.onnx | yolov5l_warboy_bdd100k_640/weights_i8.onnx [gdrive](https://drive.google.com/file/d/1ss62b0eiWp2ZWo1muKiyMYm68GNITQYr/view?usp=sharing) | 22-09-20 | 0776f5de | YOLOv5 Large | [Github](https://github.com/furiosa-ai/kevin-model-zoo) |
-| YOLOv5m | Kevin   | yolov5m_int8.onnx | yolov5m_warboy_bdd100k_640/weights_i8.onnx [gdrive](https://drive.google.com/file/d/1ss62b0eiWp2ZWo1muKiyMYm68GNITQYr/view?usp=sharing) | 22-09-20 | ec7aee78 | YOLOv5 Medium | [Github](https://github.com/furiosa-ai/kevin-model-zoo) |
+| YOLOv5l | Kevin   | yolov5l_int8.onnx | yolov5l_warboy_bdd100k_640/weights_i8.onnx [gdrive](https://drive.google.com/file/d/1ss62b0eiWp2ZWo1muKiyMYm68GNITQYr/view?usp=sharing) | 22-09-20 | 0776f5de | YOLOv5 Large | [Github](https://github.com/furiosa-ai/kevin-model-zoo), [Slack](https://furiosa-ai.slack.com/archives/C03M6M0DT4Z/p1659547467491099) |
+| YOLOv5m | Kevin   | yolov5m_int8.onnx | yolov5m_warboy_bdd100k_640/weights_i8.onnx [gdrive](https://drive.google.com/file/d/1ss62b0eiWp2ZWo1muKiyMYm68GNITQYr/view?usp=sharing) | 22-09-20 | ec7aee78 | YOLOv5 Medium | [Github](https://github.com/furiosa-ai/kevin-model-zoo), [Slack](https://furiosa-ai.slack.com/archives/C03M6M0DT4Z/p1659547467491099) |
 
 ### How to get md5 hash
 ```
