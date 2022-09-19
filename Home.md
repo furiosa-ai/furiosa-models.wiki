@@ -4,7 +4,6 @@ Welcome to the furiosa-models-experimental wiki!
 ### Prerequisites
 ```
 git clone https://github.com/furiosa-ai/furiosa-models
-git submodule update --init --recursive
 dvc pull -r origin # Set up AWS S3 credential before running it
 
 export DPKG_VERSION=0.8.0-2+nightly-220827
