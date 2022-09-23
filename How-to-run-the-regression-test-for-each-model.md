@@ -56,10 +56,12 @@ tests/
 
 # How to add the dataset required for the regression test
 
-- 데이터셋을 추가하는 방식은 자유이지만, 통일성을 위해 다음 방식을 권장합니다.
-- next-gen-infra 클러스터의 ci-furiosa-models 네임스페이스 내 데이터셋을 위한 PVC `furiosa-models-dataset` 가 존재합니다.
+- 데이터셋을 위한 PVC가 next-gen-infra 클러스터의 ci-furiosa-models 네임스페이스 내에 존재합니다.
+  - `furiosa-models-dataset`
 - CI는 동작시 tests/data 에 위 PVC에 대한 symbolic link를 생성하고 있습니다.
-- PVC `furiosa-models-dataset` 내에 원하는 데이터셋을 추가한다면, Makefile 내에서 'tests/data/ 하위에 데이터가 존재한다고 가정하고' script를 작성해도 됩니다.
+- 그래서 PVC `furiosa-models-dataset` 내에 원하는 데이터셋을 추가한 후, Makefile 내에서 *`tests/data/` 하위에 데이터가 존재한다고 가정하고* script를 작성하면 CI가 인식합니다.
+- 따라서 데이터셋을 추가하는 방식은 자유이지만, 통일성을 위해 PVC `furiosa-models-dataset`에 데이터셋을 추가하는 것을 권장합니다.
+
 - **DVC를 통해 데이터셋을 추가하는 것을 권장하지 않습니다.**
   - 데이터셋의 경우 파일의 수가 많아 (imagenet의 경우 50k+) cache 활용 여부와 상관없이 md5 checksum 검증의 오버헤드가 큽니다.
   - imagenet의 경우 dvc pull에 40분 이상의 시간이 소요됩니다.
