@@ -24,9 +24,10 @@ tests/
 풀 리퀘스트 내에서 다음과 같이 regression test를 수행할 수 있습니다.
 
 - `tekton/regression_model_***` 라벨을 붙이면 *** 모델에 대한 regression test를 수행합니다.
-  - 예시) `tekton/regression_model_ssd_resnet34` 라벨을 붙이면 ssd_resnet34 모델에 대한 regression test를 수행합니다.
+  - 예시) `tekton/regression-model-ssd-resnet34` 라벨을 붙이면 ssd-resnet34 모델에 대한 regression test를 수행합니다.
   - 주의) `tekton/` 라벨은 해당 PR이 Regression test를 다루고 있음을 표시하기 위함이 아닙니다.
     - 라벨을 붙이는 순간 K8s를 통해 NPU를 비롯한 리소스가 할당되고 테스트를 수행하니 주의해주세요.
+  - **주의) underscore(_)가 아닌 hyphen(-)를 사용함을 유의해주세요.**
 
 - 현재 각 모델별 regression test 수행시간은 대략 다음과 같습니다.
   - TBU
@@ -45,8 +46,11 @@ tests/
 
 (2) 해당 테스트를 올바르게 트리거하는 script를 Makefile에 작성합니다.
 - CI에 의해 트리거되려면 Makefile target의 이름이 반드시 다음의 naming 규칙을 따라야 합니다.
-  - regression_test_*** (***: model 이름)
-  - 예시) `regression_test_resnet50`, `regression_test_ssd_resnet34`
+  - regression-test-*** (***: model 이름)
+  - 예시) `regression-test-resnet50`, `regression-test-ssd-resnet34`
+  - **주의) underscore(_)가 아닌 hyphen(-)를 사용함을 유의해주세요.**
+    - Tekton Triggerbinding의 CEL expression이 underscore를 사용하면 의도대로 동작하지 않습니다.
+
 
 (3) 앞에서 기술된 내용과 같이, PR 내 label을 사용하여 CI를 트리거합니다.
 
