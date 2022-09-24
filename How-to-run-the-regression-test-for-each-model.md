@@ -13,8 +13,8 @@ tests/
 └─ accuracy/
     └─ test_some_npu_tests.py
 ```
-- `unit` directory는 소단위의 유닛 테스트들을 포함하고 있으며, NPU 장치 없이 동작합니다.
-- `accuracy` directory는 모델 별 정확도 테스트를 포함하고 있으며, NPU 장치를 요구하는 테스트입니다.
+- `unit/` directory는 소단위의 유닛 테스트들을 포함하고 있으며, NPU 장치 없이 동작합니다.
+- `accuracy/` directory는 모델 별 정확도 테스트를 포함하고 있으며, NPU 장치를 요구하는 테스트입니다.
 
 # How to trigger regression tests in a Pull Request
 
