@@ -1,6 +1,3 @@
-# Note
-이 문서는 아직 작성중이며 내용이 검증되지 않았습니다. 주의!
-
 # Terminology
 
 이 repository 하에서 regression test란 NPU 장치를 요구하는 테스트를 의미합니다.
@@ -10,10 +7,10 @@
 현재 tests 디렉토리의 구조는 다음과 같습니다.
 ```
 tests/    
-└─ unit
+└─ unit/
 │   └─ test_some_unit_tests.py
 │       ...
-└─ accuracy
+└─ accuracy/
     └─ test_some_npu_tests.py
 ```
 - `unit` directory는 소단위의 유닛 테스트들을 포함하고 있으며, NPU 장치 없이 동작합니다.
@@ -41,7 +38,7 @@ tests/
 # How to add a regression test for a new model
 
 (1) 해당 모델을 검증하는 테스트를 작성합니다.
-  - accuracy를 검증하는 테스트라면 `accuracy` 하위에 작성해 주세요.
+  - accuracy를 검증하는 테스트라면 `accuracy/` 하위에 작성해 주세요.
   - 테스트 디렉토리는 의미에 따라 구분합니다.
 
 (2) 해당 테스트를 올바르게 트리거하는 script를 Makefile에 작성합니다.
