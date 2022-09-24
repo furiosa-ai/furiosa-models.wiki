@@ -20,7 +20,7 @@ tests/
 
 풀 리퀘스트 내에서 다음과 같이 regression test를 수행할 수 있습니다.
 
-- `tekton/regression_model_***` 라벨을 붙이면 *** 모델에 대한 regression test를 수행합니다.
+- `tekton/regression-model-***` 라벨을 붙이면 *** 모델에 대한 regression test를 수행합니다.
   - 예시) `tekton/regression-model-ssd-resnet34` 라벨을 붙이면 ssd-resnet34 모델에 대한 regression test를 수행합니다.
   - 주의) `tekton/` 라벨은 해당 PR이 Regression test를 다루고 있음을 표시하기 위함이 아닙니다.
     - 라벨을 붙이는 순간 K8s를 통해 NPU를 비롯한 리소스가 할당되고 테스트를 수행하니 주의해주세요.
