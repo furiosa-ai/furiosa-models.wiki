@@ -62,17 +62,24 @@ tests/
 │   └─ annotations
 │   │   └─ instances_val2017.json
 │   └─ val2017
-│   │   └─ 000000000139.jpg
-└─ coco/
-│   └─ annotations
-│   │   └─ annotations
-│   └─ annotations
-│   │   └─ annotations
-└─ coco/
-│   └─ annotations
-│   │   └─ annotations
-│   └─ annotations
-│   │   └─ annotations
+│       └─ 000000000139.jpg
+│       └─ 000000000285.jpg
+│       └─ ...
+└─ imagenet/
+│   └─ aux
+│   │   └─ val.txt
+│   └─ val
+│       └─ ILSVRC2012_val_00000001.JPEG
+│       └─ ILSVRC2012_val_00000002.JPEG
+│       └─ ...
+└─ bdd100k_val/
+    └─ val.txt
+    └─ labels/100k/val/
+    │   └─ ba01e424-d3effc2d.txt
+    │   └─ ...
+    └─ images/100k/val/
+        └─ ba01e424-d3effc2d.jpg
+        └─ ...
 ```
 
 
