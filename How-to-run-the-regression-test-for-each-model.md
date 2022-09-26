@@ -55,6 +55,27 @@ tests/
 
 - 데이터셋을 위한 PVC가 next-gen-infra 클러스터의 ci-furiosa-models 네임스페이스 내에 존재합니다.
   - `furiosa-models-dataset`
+  - 하위 디렉토리 구조는 현재 다음과 같습니다.
+```
+/    
+└─ coco/
+│   └─ annotations
+│   │   └─ instances_val2017.json
+│   └─ val2017
+│   │   └─ 000000000139.jpg
+└─ coco/
+│   └─ annotations
+│   │   └─ annotations
+│   └─ annotations
+│   │   └─ annotations
+└─ coco/
+│   └─ annotations
+│   │   └─ annotations
+│   └─ annotations
+│   │   └─ annotations
+```
+
+
 - CI는 동작시 `tests/data/` 에 위 PVC에 대한 symbolic link를 생성하고 있습니다.
 - 그래서 PVC `furiosa-models-dataset` 내에 원하는 데이터셋을 추가한 후, Makefile 내에서 `tests/data/` 하위에 데이터가 존재한다고 가정하고 script를 작성하면 CI가 인식합니다.
 - 데이터셋을 추가하는 방식은 자유이지만, 통일성을 위해 PVC `furiosa-models-dataset`에 데이터셋을 추가하는 것을 권장합니다.
