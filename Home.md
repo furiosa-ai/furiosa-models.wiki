@@ -51,7 +51,7 @@ pytest .
 ## Updating CI docker image
 The docker tag should be same as the toolchain version. For example, if the toolchain version is 0.8.0-2+nightly-221023, the tag should be `asia-northeast3-docker.pkg.dev/next-gen-infra/furiosa-ai/furiosa-models:221023`.
 ```
-DOCKER_TAG=221023 make docker-build docker-push
+DOCKER_TAG=<NIGHTLY_DATE> make docker-build docker-push
 ```
 
 ## Model Sources
