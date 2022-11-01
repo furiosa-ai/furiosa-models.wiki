@@ -6,7 +6,7 @@ Welcome to the furiosa-models wiki!
 git clone https://github.com/furiosa-ai/furiosa-models
 dvc pull -r s3origin # Set up AWS S3 credential before running it
 
-export DPKG_VERSION=0.8.0-2+nightly-221023
+export DPKG_VERSION=0.8.0-2
 sudo apt-get install furiosa-libcompiler=${DPKG_VERSION} \
 furiosa-libnux=${DPKG_VERSION} \
 furiosa-libnux-extrinsic=${DPKG_VERSION}
@@ -49,9 +49,16 @@ pytest .
 ```
 
 ## Updating CI docker image
-The docker tag should be same as the toolchain version. For example, if the toolchain version is 0.8.0-2+nightly-221023, the tag should be `asia-northeast3-docker.pkg.dev/next-gen-infra/furiosa-ai/furiosa-models:221023`.
+The docker tag should be same as the toolchain version. 
+
+For example, if the toolchain version is 0.8.0-2+nightly-221023, the tag should be `asia-northeast3-docker.pkg.dev/next-gen-infra/furiosa-ai/furiosa-models:nightly-221023`.
 ```
-DOCKER_TAG=<NIGHTLY_DATE> make docker-build docker-push
+DOCKER_TAG=nightly-<NIGHTLY_DATE> make docker-build docker-push
+```
+
+For release version, you should use the release version. For example, for 0.8.0 release, the tag should be `asia-northeast3-docker.pkg.dev/next-gen-infra/furiosa-ai/furiosa-models:v0.8.0`.
+```
+DOCKER_TAG=v<RELEASE_VERSION> make docker-build docker-push
 ```
 
 ## Model Sources
