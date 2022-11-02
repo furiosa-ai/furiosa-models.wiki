@@ -13,7 +13,7 @@ furiosa-libnux-extrinsic=${DPKG_VERSION}
 ```
 
 *Version history*
-* 0.8.0+nightly-221023-?
+* 0.8.0-?+nightly-221023
 
 ### Building for Development
 ```
