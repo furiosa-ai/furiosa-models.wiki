@@ -64,6 +64,18 @@ For release version, you should use the release version. For example, for 0.8.0 
 DOCKER_TAG=v<RELEASE_VERSION> make docker-build docker-push
 ```
 
+## Packaging Binary Wheels
+* Follow https://github.com/furiosa-ai/furiosa-models/wiki#prerequisites to install prerequisites.
+* Setup .gitconfig and make sure the file contains the credential helper config as following
+```
+[credential]
+    helper = store
+```
+
+* `git clone https://github.com/furiosa-ai/furiosa-models`
+* Make sure if `$HOME/.git-credentials` exists.
+* `make build-wheel`
+
 ## Model Sources
 | Model       | Contact | Current File | Original Filename | Date     | MD5 Hash (8 chars) | Description                    | Link      |
 | ----------- | --------| ------------ | ----------------- |----------| ------------------ | ------------------------------ |-----------|
