@@ -1,8 +1,6 @@
 # Warning
 This wiki is no longer maintained
 Please refer [official documentation](https://furiosa-ai.github.io/furiosa-models) instead.
-***
-
 
 ---
 
